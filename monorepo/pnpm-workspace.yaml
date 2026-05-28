@@ -1,4 +1,6 @@
 autoInstallPeers: false
+catalog:
+  ollama: ^0.6.3
 catalogMode: prefer
 cleanupUnusedCatalogs: true
 dangerouslyAllowAllBuilds: false
